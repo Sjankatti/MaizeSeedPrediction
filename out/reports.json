@@ -1,0 +1,39 @@
+{
+ "clean": {
+  "L01": [],
+  "L02": [],
+  "L03": [],
+  "L04": [],
+  "L05": [],
+  "L06": [],
+  "L07": [],
+  "L08": [],
+  "L09": [],
+  "L10": [],
+  "L11": [],
+  "L12": []
+ },
+ "detect": {
+  "Changed digit|Number check only": 0.9166666666666666,
+  "Changed digit|Full verifier": 0.9722222222222222,
+  "Class names swapped|Number check only": 0.0,
+  "Class names swapped|Full verifier": 1.0,
+  "Decision changed|Number check only": 0.0,
+  "Decision changed|Full verifier": 1.0,
+  "Interval left out|Number check only": 0.0,
+  "Interval left out|Full verifier": 1.0,
+  "Unsupported claim, listed term|Number check only": 0.0,
+  "Unsupported claim, listed term|Full verifier": 1.0,
+  "Unsupported claim, other wording|Number check only": 0.0,
+  "Unsupported claim, other wording|Full verifier": 0.0
+ },
+ "n": {
+  "Changed digit": 72,
+  "Class names swapped": 72,
+  "Decision changed": 72,
+  "Interval left out": 72,
+  "Unsupported claim, listed term": 72,
+  "Unsupported claim, other wording": 72
+ },
+ "words": 65.08333333333333
+}

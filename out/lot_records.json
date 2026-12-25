@@ -1,0 +1,278 @@
+[
+ {
+  "lot": "L01",
+  "kernels": 800,
+  "counts": {
+   "sound": 788,
+   "discoloured": 8,
+   "broken": 0,
+   "foreign matter": 4
+  },
+  "percent": {
+   "sound": 98.5,
+   "discoloured": 1.0,
+   "broken": 0.0,
+   "foreign matter": 0.5
+  },
+  "sound_interval": [
+   97.4,
+   99.2
+  ],
+  "referred": 3,
+  "limit": 95.0,
+  "decision": "accept"
+ },
+ {
+  "lot": "L02",
+  "kernels": 600,
+  "counts": {
+   "sound": 591,
+   "discoloured": 2,
+   "broken": 1,
+   "foreign matter": 6
+  },
+  "percent": {
+   "sound": 98.5,
+   "discoloured": 0.3,
+   "broken": 0.2,
+   "foreign matter": 1.0
+  },
+  "sound_interval": [
+   97.2,
+   99.3
+  ],
+  "referred": 1,
+  "limit": 95.0,
+  "decision": "accept"
+ },
+ {
+  "lot": "L03",
+  "kernels": 800,
+  "counts": {
+   "sound": 776,
+   "discoloured": 4,
+   "broken": 17,
+   "foreign matter": 3
+  },
+  "percent": {
+   "sound": 97.0,
+   "discoloured": 0.5,
+   "broken": 2.1,
+   "foreign matter": 0.4
+  },
+  "sound_interval": [
+   95.6,
+   98.1
+  ],
+  "referred": 0,
+  "limit": 95.0,
+  "decision": "accept"
+ },
+ {
+  "lot": "L04",
+  "kernels": 800,
+  "counts": {
+   "sound": 762,
+   "discoloured": 26,
+   "broken": 8,
+   "foreign matter": 4
+  },
+  "percent": {
+   "sound": 95.2,
+   "discoloured": 3.2,
+   "broken": 1.0,
+   "foreign matter": 0.5
+  },
+  "sound_interval": [
+   93.5,
+   96.6
+  ],
+  "referred": 6,
+  "limit": 95.0,
+  "decision": "sample more"
+ },
+ {
+  "lot": "L05",
+  "kernels": 200,
+  "counts": {
+   "sound": 193,
+   "discoloured": 0,
+   "broken": 6,
+   "foreign matter": 1
+  },
+  "percent": {
+   "sound": 96.5,
+   "discoloured": 0.0,
+   "broken": 3.0,
+   "foreign matter": 0.5
+  },
+  "sound_interval": [
+   92.9,
+   98.6
+  ],
+  "referred": 0,
+  "limit": 95.0,
+  "decision": "sample more"
+ },
+ {
+  "lot": "L06",
+  "kernels": 200,
+  "counts": {
+   "sound": 191,
+   "discoloured": 6,
+   "broken": 3,
+   "foreign matter": 0
+  },
+  "percent": {
+   "sound": 95.5,
+   "discoloured": 3.0,
+   "broken": 1.5,
+   "foreign matter": 0.0
+  },
+  "sound_interval": [
+   91.6,
+   97.9
+  ],
+  "referred": 0,
+  "limit": 95.0,
+  "decision": "sample more"
+ },
+ {
+  "lot": "L07",
+  "kernels": 400,
+  "counts": {
+   "sound": 353,
+   "discoloured": 9,
+   "broken": 36,
+   "foreign matter": 2
+  },
+  "percent": {
+   "sound": 88.2,
+   "discoloured": 2.2,
+   "broken": 9.0,
+   "foreign matter": 0.5
+  },
+  "sound_interval": [
+   84.7,
+   91.2
+  ],
+  "referred": 2,
+  "limit": 95.0,
+  "decision": "reject"
+ },
+ {
+  "lot": "L08",
+  "kernels": 600,
+  "counts": {
+   "sound": 543,
+   "discoloured": 15,
+   "broken": 16,
+   "foreign matter": 26
+  },
+  "percent": {
+   "sound": 90.5,
+   "discoloured": 2.5,
+   "broken": 2.7,
+   "foreign matter": 4.3
+  },
+  "sound_interval": [
+   87.9,
+   92.7
+  ],
+  "referred": 2,
+  "limit": 95.0,
+  "decision": "reject"
+ },
+ {
+  "lot": "L09",
+  "kernels": 600,
+  "counts": {
+   "sound": 502,
+   "discoloured": 58,
+   "broken": 38,
+   "foreign matter": 2
+  },
+  "percent": {
+   "sound": 83.7,
+   "discoloured": 9.7,
+   "broken": 6.3,
+   "foreign matter": 0.3
+  },
+  "sound_interval": [
+   80.5,
+   86.5
+  ],
+  "referred": 6,
+  "limit": 95.0,
+  "decision": "reject"
+ },
+ {
+  "lot": "L10",
+  "kernels": 400,
+  "counts": {
+   "sound": 330,
+   "discoloured": 30,
+   "broken": 39,
+   "foreign matter": 1
+  },
+  "percent": {
+   "sound": 82.5,
+   "discoloured": 7.5,
+   "broken": 9.8,
+   "foreign matter": 0.2
+  },
+  "sound_interval": [
+   78.4,
+   86.1
+  ],
+  "referred": 3,
+  "limit": 95.0,
+  "decision": "reject"
+ },
+ {
+  "lot": "L11",
+  "kernels": 600,
+  "counts": {
+   "sound": 576,
+   "discoloured": 13,
+   "broken": 6,
+   "foreign matter": 5
+  },
+  "percent": {
+   "sound": 96.0,
+   "discoloured": 2.2,
+   "broken": 1.0,
+   "foreign matter": 0.8
+  },
+  "sound_interval": [
+   94.1,
+   97.4
+  ],
+  "referred": 2,
+  "limit": 95.0,
+  "decision": "sample more"
+ },
+ {
+  "lot": "L12",
+  "kernels": 200,
+  "counts": {
+   "sound": 139,
+   "discoloured": 17,
+   "broken": 23,
+   "foreign matter": 21
+  },
+  "percent": {
+   "sound": 69.5,
+   "discoloured": 8.5,
+   "broken": 11.5,
+   "foreign matter": 10.5
+  },
+  "sound_interval": [
+   62.6,
+   75.8
+  ],
+  "referred": 3,
+  "limit": 95.0,
+  "decision": "reject"
+ }
+]

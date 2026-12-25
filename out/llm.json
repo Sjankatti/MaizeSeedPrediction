@@ -1,0 +1,142 @@
+{
+ "n": 160,
+ "acc": 0.975,
+ "ci": [
+  0.9374901071333326,
+  0.9902360074537375
+ ],
+ "f1": 0.9749940645773979,
+ "cm": [
+  [
+   39,
+   0,
+   1,
+   0
+  ],
+  [
+   2,
+   38,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   39,
+   1
+  ],
+  [
+   0,
+   0,
+   0,
+   40
+  ]
+ ],
+ "rec": [
+  0.975,
+  0.95,
+  0.975,
+  1.0
+ ],
+ "low_n": 11,
+ "low_acc": 0.7272727272727273,
+ "high_acc": 0.9932885906040269,
+ "err": [
+  {
+   "no": 13,
+   "kernel": "broken_00047",
+   "truth": "B",
+   "pred": "F",
+   "low": true
+  },
+  {
+   "no": 63,
+   "kernel": "discolored_10093",
+   "truth": "D",
+   "pred": "H",
+   "low": true
+  },
+  {
+   "no": 85,
+   "kernel": "healthy_00016",
+   "truth": "H",
+   "pred": "B",
+   "low": true
+  },
+  {
+   "no": 91,
+   "kernel": "discolored_10054",
+   "truth": "D",
+   "pred": "H",
+   "low": false
+  }
+ ],
+ "vs": {
+  "SymFuse (proposed)": [
+   {
+    "acc": 0.9875,
+    "model_only": 3,
+    "llm_only": 1,
+    "p": 0.625
+   },
+   {
+    "acc": 0.98125,
+    "model_only": 3,
+    "llm_only": 2,
+    "p": 1.0
+   },
+   {
+    "acc": 0.9875,
+    "model_only": 3,
+    "llm_only": 1,
+    "p": 0.625
+   }
+  ],
+  "MobileNetV3-L": [
+   {
+    "acc": 0.975,
+    "model_only": 3,
+    "llm_only": 3,
+    "p": 1.0
+   },
+   {
+    "acc": 0.9875,
+    "model_only": 3,
+    "llm_only": 1,
+    "p": 0.625
+   },
+   {
+    "acc": 0.975,
+    "model_only": 3,
+    "llm_only": 3,
+    "p": 1.0
+   }
+  ],
+  "Handcrafted + SVM": [
+   {
+    "acc": 0.95625,
+    "model_only": 1,
+    "llm_only": 4,
+    "p": 0.375
+   },
+   {
+    "acc": 0.95625,
+    "model_only": 1,
+    "llm_only": 4,
+    "p": 0.375
+   },
+   {
+    "acc": 0.95625,
+    "model_only": 1,
+    "llm_only": 4,
+    "p": 0.375
+   }
+  ]
+ },
+ "seven": {
+  "mean": 0.94628125,
+  "lo": 0.91875,
+  "hi": 0.96875,
+  "better": 0.995
+ }
+}

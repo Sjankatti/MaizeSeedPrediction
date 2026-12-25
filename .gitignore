@@ -1,0 +1,12 @@
+corn/
+w/
+out/img.npz
+out/f_*.npz
+out/iso.npz
+out/pix.npz
+out/*.log
+paper/ms.md
+paper/raw.docx
+paper/ref.docx
+paper/figmap.json
+__pycache__/

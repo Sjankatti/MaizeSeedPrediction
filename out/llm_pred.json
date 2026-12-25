@@ -1,0 +1,1 @@
+{"pred": "BBHBDHBFFFHHFHHFBDDHBBDDDDHDDBHBDDHHHDFHBHDBBFFHBFHFBFBFFDDDHBHFBFHHBDFDDBBDHFFBBDDHBFFHBHHFBHDBDHDBBHFHDFFDDDDFBFFBHBBDHBFHHBFFFHBDFFHHFFFBHHDHFFBHBDBDDDFBHFFD", "low_conf": [7, 13, 49, 62, 63, 72, 85, 97, 136, 148, 153], "model": "Claude Opus 5.6", "note": "labels fixed before the key was read; 7 reference kernels per class had been seen during the data audit"}

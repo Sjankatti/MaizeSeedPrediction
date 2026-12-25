@@ -1,0 +1,11 @@
+torch==2.16.0
+torchvision
+timm==1.0.32
+scikit-learn==1.9.1
+scipy
+numpy
+pandas
+opencv-python
+matplotlib
+joblib
+python-docx
